@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | N Guru Prasad</title>
+<meta name="description" content="Contact N Guru Prasad by email, LinkedIn or GitHub.">
+<meta name="author" content="N Guru Prasad">
+<meta name="theme-color" content="#03050c">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Contact | N Guru Prasad">
+<meta property="og:description" content="Building Future with Code. Projects, skills and contact details.">
+<!-- After hosting, use full URLs for og:image and add <link rel="canonical" href="https://your-domain/"> -->
+<meta property="og:image" content="assets/guru-prasad.webp">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2303050c'/%3E%3Cpath d='M22 18 10 32l12 14M42 18l12 14-12 14' fill='none' stroke='%2338e1ff' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!--PAGE-->
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="glow glow-a" aria-hidden="true"></div>
+<div class="glow glow-b" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-row">
+    <a class="logo" href="index.html" aria-label="N Guru Prasad, home"><span class="logo-mark">NGP</span><span class="logo-name">Guru Prasad</span></a>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="education.html">Education</a>
+      <a href="goals.html">Goals</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+
+<section id="contact">
+  <div class="wrap">
+    <header class="head"><p class="kicker">Contact</p><h1>Let’s work together</h1></header>
+    <div class="contact-grid">
+      <div class="reveal links">
+        <p class="lead">Hiring for an internship or entry-level role, or have a project in mind? Get in touch.</p>
+        <div class="card link"><span class="label">Email</span><a href="mailto:nnrgurunagaraj0606@gmail.com">nnrgurunagaraj0606@gmail.com</a><button type="button" class="copy" data-copy="nnrgurunagaraj0606@gmail.com">Copy email</button></div>
+        <a class="card link" href="https://www.linkedin.com/in/n-guru-prasad-5666262bb" target="_blank" rel="noopener"><span class="label">LinkedIn</span><span>in/n-guru-prasad-5666262bb ↗</span></a>
+        <a class="card link" href="https://github.com/nguruprasad0606" target="_blank" rel="noopener"><span class="label">GitHub</span><span>github.com/nguruprasad0606 ↗</span></a>
+      </div>
+      <form class="card form reveal" id="contactForm" novalidate>
+        <div class="row">
+          <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+          <label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label for="subject">Subject<input id="subject" name="subject"></label>
+        <label for="message">Message<textarea id="message" name="message" rows="5" required></textarea></label>
+        <div class="actions">
+          <button class="btn primary" type="submit">Send Message</button>
+          <button class="btn" type="button" id="hireBtn">Hire Me</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status"></p>
+        <button class="copy" type="button" id="copyMsg" hidden>Copy message</button>
+      </form>
+    </div>
+  </div>
+</section>
+<nav class="wrap pager" aria-label="Previous and next page"><a class="btn ghost" href="goals.html">← Goals</a></nav>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© 2027 N Guru Prasad. Built with passion and code.</p>
+    <a href="#main">Back to top ↑</a>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<!--/PAGE-->
+<script src="js/script.js" defer></script>
+</body>
+</html>
